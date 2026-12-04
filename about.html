@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="hero">
+  <p class="eyebrow">ABOUT TRUTHLENS</p>
+  <h1>About <span>TruthLens AI</span></h1>
+  <p>AI-powered digital verification for a safer digital world.</p>
+</header>
+
+<main class="about-container">
+  <section class="panel about-main">
+    <h2>About TruthLens AI</h2>
+    <p>
+      TruthLens AI is an AI-powered digital verification platform that helps users
+      identify fake news, counterfeit logos, unsafe websites, fake products,
+      and malicious QR codes.
+    </p>
+    <p>
+      It combines Machine Learning, NLP, Computer Vision, OCR, Data Mining,
+      and URL analysis into one unified platform.
+    </p>
+    <p>
+      Users can upload content or enter a URL and receive an easy-to-understand
+      verification result with an <strong>AI Trust Score (0–100)</strong>,
+      confidence level, and explanation.
+    </p>
+    <p>
+      TruthLens AI aims to make digital safety and content verification simple
+      and accessible for everyone.
+    </p>
+  </section>
+
+  <section class="about-modules">
+    <div class="panel"><h3>📰 Fake News</h3><p>Check whether news or online information appears trustworthy.</p></div>
+    <div class="panel"><h3>🖼️ Logo</h3><p>Analyze a logo for possible counterfeiting.</p></div>
+    <div class="panel"><h3>🌐 Website Safety</h3><p>Check URLs for suspicious or phishing indicators.</p></div>
+    <div class="panel"><h3>📦 Product</h3><p>Analyze product information and authenticity indicators.</p></div>
+    <div class="panel"><h3>📱 QR Safety</h3><p>Check a QR destination before opening it.</p></div>
+  </section>
+</main>
+{% endblock %}

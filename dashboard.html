@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="hero dashboard-hero">
+  <p class="eyebrow">TRUTHLENS DASHBOARD</p>
+  <h1>What do you want to <span>verify?</span></h1>
+  <p>
+    Choose a verification service to analyze suspicious digital content
+    using AI, machine learning and data mining techniques.
+  </p>
+</header>
+
+<main class="verification-grid">
+  <a href="/#news" class="verify-card">
+    <div class="verify-icon">📰</div>
+    <h2>Fake News</h2>
+    <p>Check whether news or online information appears trustworthy.</p>
+    <span class="verify-link">Check News →</span>
+  </a>
+
+  <a href="/#logo" class="verify-card">
+    <div class="verify-icon">🖼️</div>
+    <h2>Logo</h2>
+    <p>Analyze a logo for possible counterfeiting.</p>
+    <span class="verify-link">Check Logo →</span>
+  </a>
+
+  <a href="/#website" class="verify-card">
+    <div class="verify-icon">🌐</div>
+    <h2>Website Safety</h2>
+    <p>Check URLs for suspicious or phishing indicators.</p>
+    <span class="verify-link">Check Website →</span>
+  </a>
+
+  <a href="/#product" class="verify-card">
+    <div class="verify-icon">📦</div>
+    <h2>Product</h2>
+    <p>Analyze product information and authenticity indicators.</p>
+    <span class="verify-link">Check Product →</span>
+  </a>
+
+  <a href="/#qr" class="verify-card">
+    <div class="verify-icon">📱</div>
+    <h2>QR Safety</h2>
+    <p>Check a QR destination before opening it.</p>
+    <span class="verify-link">Check QR →</span>
+  </a>
+</main>
+{% endblock %}

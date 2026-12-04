@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="hero">
+  <p class="eyebrow">AI DIGITAL TRUST ANALYZER</p>
+  <h1>One lens for <span>digital trust.</span></h1>
+  <p>
+    TruthLens integrates verification modules for news, logos, websites,
+    products and QR codes using DMT, ML, NLP, computer vision and explainable results.
+  </p>
+</header>
+
+<main class="grid">
+  <section class="panel" id="news">
+    <h2>📰 Fake News</h2>
+    <textarea id="newsText" placeholder="Paste news text..."></textarea>
+    <button type="button" onclick="runNews()">Analyze</button>
+    <div id="newsOut"></div>
+  </section>
+
+  <section class="panel" id="logo">
+    <h2>🖼️ Logo</h2>
+    <input id="logoFile" type="file" accept="image/*">
+    <button type="button" onclick="runFile('/api/logo','logoFile','logoOut','logo')">Analyze</button>
+    <div id="logoOut"></div>
+  </section>
+
+  <section class="panel" id="website">
+    <h2>🌐 Website Safety</h2>
+    <input id="urlInput" type="text" placeholder="https://example.com">
+    <button type="button" onclick="runURL()">Check URL</button>
+    <div id="urlOut"></div>
+  </section>
+
+  <section class="panel" id="qr">
+    <h2>📱 QR Safety</h2>
+    <input id="qrFile" type="file" accept="image/*">
+    <button type="button" onclick="runFile('/api/qr','qrFile','qrOut','qr')">Scan &amp; Check</button>
+    <div id="qrOut"></div>
+  </section>
+
+  <section class="panel" id="product">
+    <h2>📦 Product</h2>
+    <input id="productFile" type="file" accept="image/*">
+    <button type="button" onclick="runFile('/api/product','productFile','productOut','product')">Verify Product</button>
+    <div id="productOut"></div>
+  </section>
+</main>
+
+<section class="trust-panel" id="trustScorePanel">
+  <p class="eyebrow">OVERALL ANALYSIS</p>
+  <h2>AI Trust Score</h2>
+  <p class="muted">Run the verification modules above. The score updates using the results that can currently be assessed.</p>
+  <div id="trustScoreOut"><p class="muted">No module results yet. Analyze content to calculate an indicative score.</p></div>
+</section>
+{% endblock %}
